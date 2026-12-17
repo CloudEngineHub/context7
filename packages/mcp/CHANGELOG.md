@@ -1,5 +1,11 @@
 # @upstash/context7-mcp
 
+## 4.9.14
+
+### Patch Changes
+
+- c2b859d: Guide agents to the right tool for each question when the full experimental catalog is enabled.
+
 ## 4.9.13
 
 ### Patch Changes
